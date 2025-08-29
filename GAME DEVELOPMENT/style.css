@@ -1,0 +1,60 @@
+body {
+    margin: 0;
+    font-family: 'Courier New', Courier, monospace;
+    background-color: rgb(201, 236, 252);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+
+}
+
+.container {
+    background-color: rgb(254, 254, 254);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: rgb(49, 43, 43);
+    max-width: 400px;
+    width: 100%;
+    text-align: center;
+}
+
+button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    border-radius: 15px;
+    background-color: rgb(154, 252, 252);
+
+}
+
+#masukkan {
+    background-color: rgb(185, 240, 240);
+    margin-right: 20px;
+
+}
+
+.mainlagi {
+    background-color: #92fbfb;
+}
+
+input {
+
+    width: 80px;
+    padding: 5px;
+    border-radius: 10px;
+    border: ;
+
+}
+
+.highscore {
+    margin-top: 30px;
+    padding: white;
+    border-radius: 15px;
+}
+
+#Tebkaninput {
+    width: 200px;
+    padding: 5px;
+    border-radius: 10px;
+    border-color: rgb(1, 1, 3);
+}
